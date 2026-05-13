@@ -67,6 +67,7 @@ Linux 暂不作为第一阶段目标。后续如果要支持 Linux，可以复�
 - Claude Code CLI、Codex CLI、Gemini CLI、Aider 这类工具统一通过 CLI adapter/PTY 托管会话模型支持。
 - 第一版必须同时支持 Claude Code CLI 和 Codex CLI。
 - Gemini CLI、Aider、workbuddy CLI 等工具作为后续 adapter 扩展。
+- 项目长期定位是远程控制 AI 编程工具，不限于 CLI；Codex App、Cursor、Trae 等 App 形态工具属于后续 adapter 方向。
 - 第一版手机端展示选择 **聊天式界面为主**。
 - PTY 原始输出作为底层 transcript 保存，但默认不以远程终端形式展示。
 - 手机端主要展示用户输入、AI 输出、任务状态、关键错误、完成摘要。
